@@ -26,14 +26,16 @@ h1 {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 3rem;
-  margin-top: 5rem;
-  flex-wrap: wrap; /* Mobile wrap */
+  gap: 1.5rem; /* mobile-friendly gap */
+  margin-top: 3rem;
+  flex-wrap: wrap; /* wrap for small screens */
 }
 
 .choice {
-  height: 150px;
-  width: 150px;
+  flex: 1 1 30%; /* flex-basis 30%, shrink & grow */
+  max-width: 150px; /* max size for large screens */
+  min-width: 80px; /* minimum size for small screens */
+  aspect-ratio: 1; /* keep perfect square */
   border-radius: 50%;
   display: flex;
   justify-content: center;
@@ -49,8 +51,8 @@ h1 {
 }
 
 .choice img {
-  height: 120px;
-  width: 120px;
+  width: 80%;
+  height: 80%;
   object-fit: cover;
   border-radius: 50%;
 }
